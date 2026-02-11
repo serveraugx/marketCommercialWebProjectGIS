@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unguja Market & Commercial Web GIS</title>
+    
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" 
+          integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" 
+          crossorigin=""/>
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header>
+            <h1>Unguja Market & Commercial Web GIS</h1>
+            <p>Interactive map showing markets, commercial areas, shops, and transportation in Unguja</p>
+        </header>
+
+        <!-- Main Content -->
+        <div class="main-content">
+            <!-- Control Panel -->
+            <aside class="control-panel">
+                <div class="panel-section">
+                    <h3>Layer Control</h3>
+                    <div class="layer-controls">
+                        <label>
+                            <input type="checkbox" id="layer-marketplace" checked>
+                            <span class="layer-label">
+                              <span class="legend-marker marketplace"></span>
+                                Marketplaces
+                            </span>
+                        </label>
+                        <label>
+                            <input type="checkbox" id="layer-shops" checked>
+                            <span class="layer-label">
+                                <span class="legend-marker shops"></span>
+                                Shops
+                            </span>
+                        </label>
+                        <label>
+                            <input type="checkbox" id="layer-malls" checked>
+                            <span class="layer-label">
+                                <span class="legend-marker malls"></span>
+                                Shopping Malls
+                            </span>
+                        </label>
+                        <label>
+                            <input type="checkbox" id="layer-commercial" checked>
+                            <span class="layer-label">
+                                <span class="legend-marker commercial"></span>
+                                Commercial Areas
+                            </span>
+                        </label>
+                        <label>
+                            <input type="checkbox" id="layer-highways" checked>
+                            <span class="layer-label">
+                                <span class="legend-marker highways"></span>
+                                Highways
+                            </span>
+                        </label>
+                        <label>
+                            <input type="checkbox" id="layer-boundaries" checked>
+                            <span class="layer-label">
+                                <span class="legend-marker boundaries"></span>
+                                Administrative Boundaries
+                            </span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="panel-section">
+                    <h3>Search Features</h3>
+                    <div class="search-controls">
+                        <select id="search-type">
+                            <option value="name">Search by Name</option>
+                            <option value="shop">Search by Shop Type</option>
+                            <option value="amenity">Search by Amenity Type</option>
+                        </select>
+                        <input type="text" id="search-input" placeholder="Enter search term...">
+                        <button id="search-btn">Search</button>
+                        <button id="clear-search-btn">Clear</button>
+                    </div>
+                    <div id="search-results"></div>
+                </div>
+
+                <div class="panel-section">
+                    <h3>Legend</h3>
+                    <div class="legend">
+                        <div class="legend-item">
+                            <span class="legend-marker marketplace"></span>
+                            <span>Marketplaces</span>
+                        </div>
+                        <div class="legend-item">
+                            <span class="legend-marker shops"></span>
+                            <span>Shops</span>
+                        </div>
+                        <div class="legend-item">
+                            <span class="legend-marker malls"></span>
+                            <span>Shopping Malls</span>
+                        </div>
+                        <div class="legend-item">
+                            <span class="legend-marker commercial"></span>
+                            <span>Commercial Areas</span>
+                        </div>
+                        <div class="legend-item">
+                            <span class="legend-marker highways"></span>
+                            <span>Highways</span>
+                        </div>
+                        <div class="legend-item">
+                            <span class="legend-marker boundaries"></span>
+                            <span>Administrative Boundaries</span>
+                        </div>
+                    </div>
+                </div>
+            </aside>
+
+            <!-- Map Container -->
+            <div class="map-wrapper">
+                <div id="map"></div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <footer>
+            <p>&copy; 2026 Unguja Market & Commercial Web GIS | Data: OpenStreetMap Contributors | Built with Leaflet.js</p>
+        </footer>
+    </div>
+
+    <!-- Leaflet JS -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" 
+            integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" 
+            crossorigin=""></script>
+    
+    <!-- Custom JS -->
+    <script src="app.js"></script>
+</body>
+</html>

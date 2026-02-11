@@ -1,0 +1,16 @@
+{
+"type": "FeatureCollection",
+"name": "shop_mall_unguja_points",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"xy_coordinate_resolution": 1e-15,
+"features": [
+{ "type": "Feature", "properties": { "full_id": "n6779053958", "osm_id": "6779053958", "osm_type": "node", "shop": "mall", "name": "EVERGREEN CENTER", "addr:ward": "Mlandege", "addr:region": "Zanzibar Urban West Region", "addr:district": "Zanzibar Urban" }, "geometry": { "type": "Point", "coordinates": [ 39.1991406, -6.1602706 ] } },
+{ "type": "Feature", "properties": { "full_id": "n6779053966", "osm_id": "6779053966", "osm_type": "node", "shop": "mall", "name": "Zantel Shop Mlandege", "addr:ward": "Mlandege", "addr:region": "Zanzibar Urban West Region", "addr:district": "Zanzibar Urban" }, "geometry": { "type": "Point", "coordinates": [ 39.1993009, -6.1591452 ] } },
+{ "type": "Feature", "properties": { "full_id": "n6779062502", "osm_id": "6779062502", "osm_type": "node", "shop": "mall", "name": "Michenzani Mall", "addr:ward": "Rahaleo", "addr:region": "Zanzibar Urban West Region", "addr:district": "Zanzibar Urban" }, "geometry": { "type": "Point", "coordinates": [ 39.2001404, -6.16524 ] } },
+{ "type": "Feature", "properties": { "full_id": "n6779074904", "osm_id": "6779074904", "osm_type": "node", "shop": "mall", "name": "Kwa hassan supu", "addr:ward": "Mwembe Makumbi", "addr:region": "Zanzibar Urban West Region", "addr:district": "Zanzibar Urban" }, "geometry": { "type": "Point", "coordinates": [ 39.2098014, -6.1499459 ] } },
+{ "type": "Feature", "properties": { "full_id": "n6779074947", "osm_id": "6779074947", "osm_type": "node", "shop": "mall", "name": "Shaaban shop", "addr:ward": "Mwembe Makumbi", "addr:region": "Zanzibar Urban West Region", "addr:district": "Zanzibar Urban" }, "geometry": { "type": "Point", "coordinates": [ 39.2110567, -6.1507839 ] } },
+{ "type": "Feature", "properties": { "full_id": "n6779074954", "osm_id": "6779074954", "osm_type": "node", "shop": "mall", "name": "local shop", "addr:ward": "Mwembe Makumbi", "addr:region": "Zanzibar Urban West Region", "addr:district": "Zanzibar Urban" }, "geometry": { "type": "Point", "coordinates": [ 39.2102939, -6.1508483 ] } },
+{ "type": "Feature", "properties": { "full_id": "n6787400831", "osm_id": "6787400831", "osm_type": "node", "shop": "mall", "name": "fajda_classi_wear", "addr:ward": "Gulioni", "addr:region": "Zanzibar Urban West Region", "addr:district": "Zanzibar Urban" }, "geometry": { "type": "Point", "coordinates": [ 39.202409, -6.1580729 ] } },
+{ "type": "Feature", "properties": { "full_id": "n9189348881", "osm_id": "9189348881", "osm_type": "node", "shop": "mall", "name": "Michenzani Mall", "addr:ward": null, "addr:region": null, "addr:district": null }, "geometry": { "type": "Point", "coordinates": [ 39.1996307, -6.164832 ] } }
+]
+}
